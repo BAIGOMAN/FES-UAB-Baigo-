@@ -29,7 +29,7 @@ def mitjana(nums):
     return suma/len(nums)
 
 print(mitjana([1,2,3,3,4,5]))
-"""
+
 # Exercici 4: Suma amb *args
 print("\nExercici 4:")
 
@@ -42,3 +42,4 @@ def sumar(*args):
 print(sumar(1, 2))
 print(sumar(1, 2, 3, 4, 5))
 print(sumar(1, 2, 3, 4, 5, 6, 7, 8, 9, 10))
+"""
