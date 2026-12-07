@@ -95,12 +95,12 @@ print("\nExercici 9:")
 def min_max(nums):
     min=nums[0]
     max=nums[0]
-    for numbers in nums:
+    for numbers in nums[1:]:
         if numbers<min:
             min=numbers
         if numbers>max:
             max=numbers
-    return min(nums), max(nums)
+    return  min(nums), max(nums)
 
 min, max=min_max([3,5,45,7,4,1])
 print(f"El mínim és {min} i el màxim és {max}")
