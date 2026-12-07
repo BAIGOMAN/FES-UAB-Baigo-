@@ -13,3 +13,14 @@ print("\nExercici 2:")
 print(persona["aficiones"][1])
 persona["edad"]= 20
 print(persona["edad"])
+
+# Exercici 3: Afegir i eliminar // Afegeix la clau "grau" a l'estudiant i elimina després la clau "edat" amb del.
+print("\nExercici 3:")
+persona["grado"] = "Ing. Sist. Telecos"
+del persona["edad"]
+print(persona)
+
+# Exercici 4: Comprovar claus
+print("\nExercici 4:")
+print("nombre" in persona)
+print("emailin" in persona)
