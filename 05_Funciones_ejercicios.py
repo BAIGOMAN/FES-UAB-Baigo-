@@ -89,7 +89,7 @@ def contar_vocals(frase):
     return contador
 
 print(contar_vocals("Hola, com estas?")) #los accentos no los cuenta como vocales
-"""
+
 # Exercici 9: Retorn múltiple (mínim i màxim)
 print("\nExercici 9:")
 def min_max(nums):
@@ -104,3 +104,16 @@ def min_max(nums):
 
 min, max=min_max([3,5,45,7,4,1])
 print(f"El mínim és {min} i el màxim és {max}")
+"""
+# Exercici 10: Palíndrom
+print("\nExercici 10:")
+def es_palindrome(texto):
+    texto=texto.lower()
+    if texto[::] == texto[::-1]:
+        palindrome = True
+    else:
+        palindrome = False
+    return palindrome
+
+print(es_palindrome("rAdar"))
+print(es_palindrome("alas"))
