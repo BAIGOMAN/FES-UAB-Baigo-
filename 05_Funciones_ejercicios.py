@@ -104,7 +104,7 @@ def min_max(nums):
 
 min, max=min_max([3,5,45,7,4,1])
 print(f"El mínim és {min} i el màxim és {max}")
-"""
+
 # Exercici 10: Palíndrom
 print("\nExercici 10:")
 def es_palindrome(texto):
@@ -117,3 +117,4 @@ def es_palindrome(texto):
 
 print(es_palindrome("rAdar"))
 print(es_palindrome("alas"))
+"""
