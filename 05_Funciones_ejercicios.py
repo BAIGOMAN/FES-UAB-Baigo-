@@ -100,7 +100,7 @@ def min_max(nums):
             min=numbers
         if numbers>max:
             max=numbers
-    return  min(nums), max(nums)
+    return  min, max
 
 min, max=min_max([3,5,45,7,4,1])
 print(f"El mínim és {min} i el màxim és {max}")
