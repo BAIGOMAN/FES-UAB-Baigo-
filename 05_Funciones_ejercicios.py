@@ -42,4 +42,65 @@ def sumar(*args):
 print(sumar(1, 2))
 print(sumar(1, 2, 3, 4, 5))
 print(sumar(1, 2, 3, 4, 5, 6, 7, 8, 9, 10))
+
+# Exercici 5: Taula de multiplicar
+print("\nExercici 5:")
+def taula_multiplicar(num):
+    for i in range(1, 11):
+        print(f"{num} x {i} = {num * i}")
+
+taula_multiplicar(5)
+
+# Exercici 6: Informació amb **kwargs
+print("\nExercici 6:")
+def mostrar_perfil(**kwargs):
+  for clau, valor in kwargs.items():
+    print(f"{clau}: {valor}")
+mostrar_perfil(nom="Baigo", edat=19, grau="Enginyeria de Sistemes de Telecomunicació")
+
+# Exercici 7: Reconvertir exercicis anteriors
+print("\nExercici 7:")
+def factorial(n):
+  resultat = 1
+  comptador = 1
+  while comptador <= n:
+    resultat *= comptador
+    comptador += 1
+  return resultat
+
+def maxim(numeros):
+  valor_maxim = numeros[0]
+  for numero in numeros:
+    if numero > valor_maxim:
+      valor_maxim = numero
+  return valor_maxim
+
+print(f"El factorial de 5 és {factorial(5)}")  
+print(f"El màxim és {maxim([15, 5, 25, 10, 20])}")  
+
+# Exercici 8: Comptar vocals
+print("\nExercici 8:")
+def contar_vocals(frase):
+    vocals = "aeiouAEIOU"
+    contador = 0
+    for lletra in frase.lower():
+        if lletra in vocals:
+            contador += 1
+    return contador
+
+print(contar_vocals("Hola, com estas?")) #los accentos no los cuenta como vocales
 """
+# Exercici 9: Retorn múltiple (mínim i màxim)
+print("\nExercici 9:")
+def min_max(nums):
+    min=nums[0]
+    max=nums[0]
+    for numbers in nums:
+        if numbers<min:
+            min=numbers
+        if numbers>max:
+            max=numbers
+    return min(nums), max(nums)
+
+min, max=min_max([3,5,45,7,4,1])
+print(f"El mínim és {min} i el màxim és {max}")
