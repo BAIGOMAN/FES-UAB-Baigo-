@@ -24,3 +24,7 @@ print(persona)
 print("\nExercici 4:")
 print("nombre" in persona)
 print("emailin" in persona)
+
+# Exercici 5: Recórrer un diccionari
+print("\nExercici 5:")
+
