@@ -28,3 +28,22 @@ print("emailin" in persona)
 # Exercici 5: Recórrer un diccionari
 print("\nExercici 5:")
 
+print("items:")
+print(persona.items())
+
+# Exercici 6: Comptar paraules
+# Donada la llista de paraules:
+# Crea un diccionari que indiqui quantes vegades apareix cada paraula.
+print("\nExercici 6:")
+
+paraules = ["sol", "lluna", "sol", "estrella", "lluna", "sol"]
+
+cuenta = {}
+
+for paraula in paraules:
+    if paraula in cuenta:
+        cuenta[paraula] += 1
+    else: 
+        cuenta[paraula] = 1
+print(cuenta)
+
