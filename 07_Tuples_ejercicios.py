@@ -21,3 +21,4 @@ llista = list(tupla)
 llista.sort()
 tupla = tuple(llista)
 print("La tulpa ordenada es asi:", tupla)
+
